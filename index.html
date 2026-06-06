@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Pizzaria O Barão</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Página Inicial</a></li>
+                <li><a href="#">Cardápio</a></li>
+                <li><button id="open-cart-btn" class="cart-btn">🛒 Carrinho</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-image">
+        <div class="hero-text">
+            <h2>Bem-vindo ao Nosso Cardápio</h2>
+            <p>Os melhores pratos com ingredientes selecionados</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <h3>Destaques do Dia</h3>
+        <p>Escolha seus pratos favoritos e adicione ao carrinho!</p>
+        </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-cart-btn" class="close-btn">&times;</span>
+            <h2>🛒 Seu Carrinho</h2>
+            <hr>
+            <div class="cart-items">
+                <p>O seu carrinho está vazio no momento.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: R$ 0,00</strong>
+            </div>
+            <button class="checkout-btn">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h4>Contato</h4>
+            <p>📞 Telefone: (85) 99999-9999</p>
+            <p>📧 E-mail: contato@.com</p>
+            <p>📍 Endereço: Rua do Sabor, 123 - araturi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
